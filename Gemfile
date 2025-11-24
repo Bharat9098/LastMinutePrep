@@ -39,7 +39,7 @@ gem "bootsnap", require: false
 gem 'devise' # authentication
 gem 'omniauth-google-oauth2', '~> 1.1', '>= 1.1.1' # google login
 gem 'pg_search' # full-text search powered by Postgres
-gem 'friendly_id', '~> 5.4.0' # slugging for questions (optional)
+gem 'friendly_id', '~> 5.5.1' # slugging for questions (optional)
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
